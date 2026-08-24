@@ -19,18 +19,18 @@ export default async function VendorPage() {
     .single();
 
   return (
-    <main className="min-h-screen bg-[#f5f8f3] px-6 py-12 text-[#17241b]">
+    <main className="min-h-screen bg-[#f8f4fb] px-6 py-12 text-[#1e1329]">
       <div className="mx-auto max-w-3xl">
-        <Link href="/" className="text-sm font-bold text-[#176b45]">
+        <Link href="/" className="text-sm font-bold text-[#7c1fa2]">
           ← ODORAMALL
         </Link>
-        <p className="mt-14 text-xs font-bold uppercase tracking-[.16em] text-[#176b45]">
+        <p className="mt-14 text-xs font-bold uppercase tracking-[.16em] text-[#7c1fa2]">
           Vendor onboarding
         </p>
         <h1 className="mt-3 text-4xl font-extrabold tracking-[-.055em]">
           Welcome{profile?.full_name ? `, ${profile.full_name}` : ""}.
         </h1>
-        <p className="mt-4 max-w-xl text-lg leading-8 text-[#627064]">
+        <p className="mt-4 max-w-xl text-lg leading-8 text-[#6f6079]">
           Let&apos;s finish setting up {profile?.business_name || "your"} shop
           so customers can discover it on ODORAMALL.
         </p>

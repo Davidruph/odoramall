@@ -89,13 +89,13 @@ export function VendorOnboarding({
   if (profile.onboarding_complete)
     return (
       <div className="mt-10 rounded-3xl bg-white p-8 text-center shadow-sm">
-        <span className="mx-auto grid size-14 place-items-center rounded-full bg-[#e5f1e8] text-[#176b45]">
+        <span className="mx-auto grid size-14 place-items-center rounded-full bg-[#f3e6fb] text-[#7c1fa2]">
           <Check size={28} />
         </span>
         <h2 className="mt-5 text-2xl font-extrabold">
           Your application is complete.
         </h2>
-        <p className="mx-auto mt-3 max-w-md leading-7 text-[#657267]">
+        <p className="mx-auto mt-3 max-w-md leading-7 text-[#6f6079]">
           Thank you. Our team will review your vendor details and contact you
           when your shop is ready to go live.
         </p>
@@ -103,17 +103,17 @@ export function VendorOnboarding({
     );
 
   const input =
-    "mt-1.5 w-full rounded-xl border border-[#d7ddd5] bg-white px-4 py-3 text-sm outline-none focus:border-[#176b45]";
+    "mt-1.5 w-full rounded-xl border border-[#ded0ea] bg-white px-4 py-3 text-sm outline-none focus:border-[#7c1fa2]";
   return (
     <div className="mt-10 rounded-3xl bg-white p-6 shadow-sm sm:p-8">
       <div className="mb-9 grid grid-cols-3 gap-2">
         {labels.map((label, index) => (
           <div key={label}>
             <div
-              className={`h-1 rounded-full ${index <= step ? "bg-[#176b45]" : "bg-[#dfe7df]"}`}
+              className={`h-1 rounded-full ${index <= step ? "bg-[#7c1fa2]" : "bg-[#e6dcef]"}`}
             />
             <p
-              className={`mt-3 text-xs font-bold ${index === step ? "text-[#176b45]" : "text-[#829084]"}`}
+              className={`mt-3 text-xs font-bold ${index === step ? "text-[#7c1fa2]" : "text-[#9186a0]"}`}
             >
               0{index + 1} <span className="hidden sm:inline">{label}</span>
             </p>
@@ -191,7 +191,7 @@ export function VendorOnboarding({
         )}
         {step === 1 && (
           <>
-            <p className="rounded-xl bg-[#f5f8f3] p-4 text-sm leading-6 text-[#5e6d61]">
+            <p className="rounded-xl bg-[#f8f4fb] p-4 text-sm leading-6 text-[#6f6079]">
               These details are reviewed privately by the ODORAMALL team before
               your shop goes live.
             </p>
@@ -244,8 +244,8 @@ export function VendorOnboarding({
           <>
             <div>
               <label className="text-sm font-bold">Your shop address</label>
-              <div className="mt-1.5 flex overflow-hidden rounded-xl border border-[#d7ddd5] focus-within:border-[#176b45]">
-                <span className="bg-[#f5f8f3] px-4 py-3 text-sm text-[#657267]">
+              <div className="mt-1.5 flex overflow-hidden rounded-xl border border-[#ded0ea] focus-within:border-[#7c1fa2]">
+                <span className="bg-[#f8f4fb] px-4 py-3 text-sm text-[#6f6079]">
                   odoramall.com/shop/
                 </span>
                 <input
@@ -258,7 +258,7 @@ export function VendorOnboarding({
                   className="min-w-0 flex-1 px-3 text-sm outline-none"
                 />
               </div>
-              <p className="mt-2 text-xs text-[#758277]">
+              <p className="mt-2 text-xs text-[#6f6079]">
                 Use lowercase letters, numbers and hyphens only.
               </p>
             </div>
@@ -273,7 +273,7 @@ export function VendorOnboarding({
                 className={input}
               />
             </div>
-            <p className="rounded-xl bg-[#e5f1e8] p-4 text-sm leading-6 text-[#3c644a]">
+            <p className="rounded-xl bg-[#f3e6fb] p-4 text-sm leading-6 text-[#6b21a8]">
               Once submitted, your application goes to the ODORAMALL team for
               review. You&apos;ll be contacted before your store is published.
             </p>
@@ -285,7 +285,7 @@ export function VendorOnboarding({
             <button
               type="button"
               onClick={() => setStep(step - 1)}
-              className="inline-flex items-center gap-2 text-sm font-bold text-[#176b45]"
+              className="inline-flex items-center gap-2 text-sm font-bold text-[#7c1fa2]"
             >
               <ArrowLeft size={16} />
               Back
@@ -296,7 +296,7 @@ export function VendorOnboarding({
           <button
             disabled={saving}
             type="submit"
-            className="inline-flex items-center gap-2 rounded-xl bg-[#176b45] px-5 py-3.5 text-sm font-bold text-white disabled:opacity-60"
+            className="inline-flex items-center gap-2 rounded-xl bg-[#6d28d9] px-5 py-3.5 text-sm font-bold text-white transition-colors hover:bg-[#5b21b6] disabled:opacity-60"
           >
             {saving ? (
               <>
