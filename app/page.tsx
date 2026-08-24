@@ -15,6 +15,7 @@ import {
 import { AuthDialog } from "@/components/auth-dialog";
 import Image from "next/image";
 import logo from "./icon.png";
+import heroImage from "./hero.png";
 
 const benefits = [
   "A trusted storefront for your business",
@@ -98,18 +99,15 @@ export default function Home() {
         </nav>
       )}
 
-      <section
-        id="top"
-        className="relative mx-auto grid max-w-7xl gap-12 px-6 pb-24 pt-14 lg:grid-cols-[1.08fr_.92fr] lg:px-10 lg:pb-32 lg:pt-20"
-      >
+      <section className="mx-auto grid max-w-7xl gap-12 px-6 pb-24 pt-14 lg:grid-cols-[.9fr_1.1fr] lg:items-center lg:px-10 lg:pb-32 lg:pt-20">
         <div className="relative z-10 max-w-2xl">
           <p className="mb-6 inline-flex items-center gap-2 rounded-full bg-[#f3e6fb] px-4 py-2 text-xs font-bold uppercase tracking-[.14em] text-[#7c1fa2]">
             <span className="size-2 rounded-full bg-[#d946ef]" /> Nigeria&apos;s
             growing marketplace
           </p>
-          <h1 className="text-5xl font-extrabold leading-[.98] tracking-[-.065em] text-[#1e1329] sm:text-6xl lg:text-7xl">
+          <h1 className="text-5xl font-extrabold leading-[.98] tracking-[-.065em] sm:text-6xl lg:text-7xl">
             Your business deserves a{" "}
-            <span className="bg-gradient-to-r from-[#7c1fa2] to-[#d946ef] bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-[#7c1fa2] to-[#d946ef] bg-clip-text text-transparent">
               bigger market.
             </span>
           </h1>
@@ -148,39 +146,26 @@ export default function Home() {
             </span>
           </div>
         </div>
-        <div className="relative min-h-[420px] lg:min-h-[510px]">
-          <div className="absolute inset-0 rotate-3 rounded-[2.5rem] bg-[#e6d8f5]" />
-          <div className="absolute inset-4 overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#5b21b6] to-[#86198f] p-6 sm:p-9">
-            <div className="flex items-center justify-between text-white">
-              <span className="text-sm font-semibold">
-                ODORAMALL seller space
-              </span>
-              <span className="rounded-full bg-white/15 px-3 py-1.5 text-xs font-medium">
-                Open for business
-              </span>
-            </div>
-            <div className="absolute left-10 top-28 rounded-2xl bg-white p-4 shadow-lg">
-              <ShoppingBag className="mb-2 text-[#c026d3]" size={21} />
-              <p className="text-xs font-bold text-[#1e1329]">Sell simply</p>
-              <p className="text-[11px] text-[#7a6c86]">List. Connect. Grow.</p>
-            </div>
-            <div className="absolute bottom-7 left-6 right-6 rounded-2xl bg-[#fdfaff] p-5 shadow-2xl sm:left-9 sm:right-9 sm:p-6">
-              <div className="flex items-start justify-between">
-                <div>
-                  <p className="text-xs font-bold uppercase tracking-[.13em] text-[#7a6c86]">
-                    Your shop, online
-                  </p>
-                  <p className="mt-2 text-xl font-extrabold tracking-[-.04em]">
-                    Ready for more customers.
-                  </p>
-                </div>
-                <Store className="text-[#7c1fa2]" />
+
+        <div className="relative mx-auto w-full max-w-2xl lg:pl-4">
+          <div className="absolute -inset-3 rotate-2 rounded-[2rem] bg-[#e6d8f5]" />
+          <div className="relative aspect-[4/3] overflow-hidden rounded-[1.75rem] border-8 border-white bg-[#291039] shadow-2xl">
+            <Image
+              src={heroImage}
+              alt="Happy shoppers carrying ODORAMALL bags"
+              className="h-full w-full object-cover object-[center_38%]"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#1e1329]/65 via-transparent to-transparent" />
+            <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between text-white sm:bottom-7 sm:left-7 sm:right-7">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[.16em] text-[#f0abfc]">
+                  ODORAMALL community
+                </p>
+                <p className="mt-1 text-xl font-extrabold tracking-[-.04em] sm:text-2xl">
+                  Shop local. Grow together.
+                </p>
               </div>
-              <div className="mt-5 grid grid-cols-3 gap-2">
-                <div className="h-16 rounded-xl bg-[#e9d5ff]" />
-                <div className="h-16 rounded-xl bg-[#d8b4fe]" />
-                <div className="h-16 rounded-xl bg-[#f0abfc]" />
-              </div>
+              <Store className="size-7 text-[#f0abfc]" />
             </div>
           </div>
         </div>
