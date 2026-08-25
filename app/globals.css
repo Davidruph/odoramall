@@ -4,9 +4,24 @@
 
 @custom-variant dark (&:is(.dark *));
 
-@theme inline { --font-sans: Arial, Helvetica, sans-serif; --font-mono: "SFMono-Regular", Consolas, monospace; }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background: #fbfaf7; }
-button, a { -webkit-tap-highlight-color: transparent; }
-button { cursor: pointer; }
+@theme inline {
+  --font-sans: var(--font-dm-sans);
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #fbfaf7;
+  font-family: var(--font-dm-sans), sans-serif;
+}
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+button {
+  cursor: pointer;
+}
